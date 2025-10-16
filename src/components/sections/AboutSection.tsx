@@ -23,7 +23,7 @@ const AboutSection = () => {
       <div className="container mx-auto px-6">
         <SectionHeading 
           title="About Me"
-          subtitle="Get to know me and my journey in the world of web development."
+          subtitle="Get to know me and my journey in the world of Java Development."
         />
         
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -35,7 +35,7 @@ const AboutSection = () => {
             className="relative"
           >
             <LoadingImage 
-              src="/sahil google.jpg"
+              src="/about waala.jpg"
               alt="Sahil working"
               className="rounded-lg shadow-xl w-full object-cover max-h-[500px]"
             />
@@ -52,7 +52,7 @@ const AboutSection = () => {
                   <Briefcase size={20} />
                 </div>
                 <div>
-                  <h3 className="font-semibold text-gray-900 dark:text-white">Full Stack Developer</h3>
+                  <h3 className="font-semibold text-gray-900 dark:text-white">Full Stack Java Developer</h3>
                   <p className="text-sm text-gray-500 dark:text-gray-400">Freelancer</p>
                 </div>
               </div>
@@ -70,7 +70,7 @@ const AboutSection = () => {
                 Crafting digital experiences with code and creativity
               </h3>
               <p className="text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
-                👋 Hello! I'm Sahil Ali, a passionate Full Stack Developer with a strong foundation in building dynamic and interactive web applications. My journey in tech started during my college years, where I quickly developed a deep interest in software development, leading me to work on impactful projects and participate in competitive hackathons.
+                👋 Hello! I'm Sahil Ali, a passionate Full Stack Java Developer with a strong foundation in building dynamic and interactive web applications. My journey in tech started during my college years, where I quickly developed a deep interest in software development, leading me to work on impactful projects and participate in competitive hackathons.
               </p>
               <p className="text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
                💻 With hands-on experience in web and mobile development, I've worked on a variety of projects, ranging from 🚀 freelancing platforms to 🔐 cybersecurity awareness applications. I specialize in 💡 JavaScript ecosystems, particularly ⚛️ React.js for frontend and 🖥️ Node.js for backend, while also having a strong grasp of ☕ Java, 🔣 C, and 🐍 Python.

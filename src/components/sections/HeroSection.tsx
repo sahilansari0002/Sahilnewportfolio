@@ -156,7 +156,7 @@ const HeroSection = () => {
                 }}
               >
                 <LoadingImage 
-                  src="/sahil google.jpg"
+                  src="/sahil 2.jpg"
                   alt="Sahil Ali"
                   className="w-full h-full object-cover"
                 />

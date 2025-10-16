@@ -38,18 +38,6 @@ export const skills: Skill[] = [
     category: 'backend'
   },
   {
-    name: 'Express',
-    icon: 'express',
-    proficiency: 80,
-    category: 'backend'
-  },
-  {
-    name: 'MongoDB',
-    icon: 'mongodb',
-    proficiency: 75,
-    category: 'backend'
-  },
-  {
     name: 'SQL',
     icon: 'sql',
     proficiency: 80,
@@ -73,22 +61,11 @@ export const skills: Skill[] = [
     proficiency: 85,
     category: 'programming-language'
   },
-  {
-    name: 'C++',
-    icon: 'cpp',
-    proficiency: 80,
-    category: 'programming-language'
-  },
+
   {
     name: 'Java',
     icon: 'java',
     proficiency: 90,
-    category: 'programming-language'
-  },
-  {
-    name: 'Python',
-    icon: 'python',
-    proficiency: 50,
     category: 'programming-language'
   }
 
